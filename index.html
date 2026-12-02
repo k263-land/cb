@@ -51,12 +51,12 @@ input[type=password]:focus{border-color:var(--accent)}
 <body>
 <div class="card">
   <h1>다품목성 판촉혜택 통합 조회</h1>
-  <div class="sub">LG · Samsung · 기준일 2026.11.11</div>
+  <div class="sub">LG · Samsung · 기준일 2026.12.02</div>
   <div class="update-box">
-    <div class="ut">업데이트 내역_11.11일</div>
+    <div class="ut">업데이트 내역_12.02일</div>
     <ol>
-      <li>26.11월 검증마감 데이터 적용(완)</li>
-      <li>추가 소급 접수는 11.12일(목) 까지 추가등록</li>
+      <li>26.12월 검증데이터 게시(완)</li>
+      <li>이상 접수는 12.08일(화)까지 등록요망</li>
       <li>해당 URL는 참고用 활용 - 게시판 엑셀기준 확인</li>
       <li>동일 유형은 샘플 1건만 등록, 상세내용에 추가 기재</li>
       <li>LG 입주/혼수 반려건은 GW메일로 접수</li>
@@ -79,7 +79,7 @@ input[type=password]:focus{border-color:var(--accent)}
   </div>
 </div>
 <script>
-var PW_HASH='cea2b6faac5ac4773cf31aae9e1360dd28ba8e744b847c49fa96452246a2fd5c';
+var PW_HASH='2684b369bcaa97ba9b12608bf246040b2a5773353b7f50a6f7b95a9a4647c060';
 var ADM_HASH='2bf947e7c9880b7bc46d04ffb60b354a74c1049b1aaa210801ebea82b5066452';
 function sha256(str){var buf=new TextEncoder().encode(str);return crypto.subtle.digest('SHA-256',buf).then(function(h){return Array.from(new Uint8Array(h)).map(function(b){return b.toString(16).padStart(2,'0');}).join('');});}
 function doLogin(){var pw=document.getElementById('pw').value;if(!pw){document.getElementById('err').textContent='비밀번호를 입력해 주세요';return;}sha256(pw).then(function(h){if(h===PW_HASH||h===ADM_HASH){sessionStorage.setItem('auth','1');sessionStorage.setItem('adm',h===ADM_HASH?'1':'0');showLinks(h===ADM_HASH);}else{document.getElementById('err').textContent='비밀번호가 맞지 않습니다';document.getElementById('pw').value='';document.getElementById('pw').focus();}});}
